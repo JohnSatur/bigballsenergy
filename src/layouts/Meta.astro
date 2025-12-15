@@ -1,0 +1,12 @@
+---
+import { SITE } from '@/data/constants';
+const author = SITE.author;
+const description = SITE.description;
+---
+
+<!-- General meta -->
+<meta charset="utf-8" />
+<meta name="author" content={author} />
+<meta name="description" content={description} />
+<meta name="viewport" content="width=device-width" />
+<meta name="generator" content={Astro.generator} />

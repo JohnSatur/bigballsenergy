@@ -1,0 +1,26 @@
+---
+import '@/styles/global.css';
+import Meta from '@/layouts/Meta.astro';
+
+interface Props {
+  title?: string;
+  lang?: string;
+}
+
+const {
+  title = 'Big Balls Energy',
+  lang = 'es-MX'
+} = Astro.props;
+---
+
+<html lang={ lang }>
+  <head>
+    <Meta />
+    <title>{ title }</title>
+  </head>
+  <body>
+    <!-- TODO: Header -->
+    <slot />
+    <!-- TODO: Footer -->
+  </body>
+</html>
